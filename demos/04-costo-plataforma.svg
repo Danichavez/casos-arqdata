@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs>
+<linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#312e81"/><stop offset=".6" stop-color="#4f46e5"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#1e1b4b" flood-opacity=".07"/></filter>
+<clipPath id="heroclip"><rect x="24" y="24" width="1152" height="140" rx="20"/></clipPath>
+</defs>
+<rect x="0.0" y="0.0" width="1200.0" height="800.0" rx="0" fill="#f3f4fb" />
+<rect x="24.0" y="24.0" width="1152.0" height="140.0" rx="20" fill="url(#hero)" />
+<g clip-path="url(#heroclip)" fill="#ffffff"><circle cx="1080" cy="40" r="110" opacity=".08"/><circle cx="960" cy="170" r="80" opacity=".07"/></g>
+<text x="56.0" y="62.0" font-size="13" fill="#ffffff" font-weight="600" text-anchor="start" opacity="0.85">CASO 04 · DISTRIBUIDORA EJEMPLO (EMPRESA FICTICIA)</text>
+<text x="56.0" y="102.0" font-size="30" fill="#ffffff" font-weight="700" text-anchor="start" opacity="1">¿Cuánto cuesta realmente la plataforma de datos?</text>
+<text x="56.0" y="136.0" font-size="16" fill="#ffffff" font-weight="400" text-anchor="start" opacity="0.9">Costo mensual en AWS por servicio y por proceso, junio a noviembre de 2026.</text>
+<rect x="988.0" y="45.0" width="185.9" height="23.0" rx="11.5" fill="#ffffff33" /><text x="1080.9" y="63.0" font-size="13" fill="#ffffff" font-weight="600" text-anchor="middle" opacity="1">DEMO · datos ficticios</text>
+<rect x="24.0" y="184.0" width="373.3" height="100.0" rx="16" fill="#ffffff" filter="url(#sh)"/>
+<rect x="44.0" y="204.0" width="36.0" height="36.0" rx="10" fill="#fef3c7" />
+<circle cx="62.0" cy="222" r="6" fill="#d97706"/>
+<text x="94.0" y="218.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="start" opacity="1">Costo de noviembre</text>
+<text x="94.0" y="250.0" font-size="26" fill="#312e81" font-weight="700" text-anchor="start" opacity="1">USD 2.100</text>
+<text x="94.0" y="272.0" font-size="12.5" fill="#b45309" font-weight="500" text-anchor="start" opacity="1">Presupuesto: USD 2.000 al mes</text>
+<rect x="413.3" y="184.0" width="373.3" height="100.0" rx="16" fill="#ffffff" filter="url(#sh)"/>
+<rect x="433.3" y="204.0" width="36.0" height="36.0" rx="10" fill="#fef3c7" />
+<circle cx="451.3333333333333" cy="222" r="6" fill="#d97706"/>
+<text x="483.3" y="218.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="start" opacity="1">Alza en 6 meses</text>
+<text x="483.3" y="250.0" font-size="26" fill="#312e81" font-weight="700" text-anchor="start" opacity="1">+39%</text>
+<text x="483.3" y="272.0" font-size="12.5" fill="#b45309" font-weight="500" text-anchor="start" opacity="1">El volumen de datos subió 9%</text>
+<rect x="802.7" y="184.0" width="373.3" height="100.0" rx="16" fill="#ffffff" filter="url(#sh)"/>
+<rect x="822.7" y="204.0" width="36.0" height="36.0" rx="10" fill="#fef3c7" />
+<circle cx="840.6666666666666" cy="222" r="6" fill="#d97706"/>
+<text x="872.7" y="218.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="start" opacity="1">Costo sin dueño asignado</text>
+<text x="872.7" y="250.0" font-size="26" fill="#312e81" font-weight="700" text-anchor="start" opacity="1">19%</text>
+<text x="872.7" y="272.0" font-size="12.5" fill="#b45309" font-weight="500" text-anchor="start" opacity="1">No se sabe qué proceso lo genera</text>
+<rect x="24.0" y="304.0" width="744.0" height="330.0" rx="16" fill="#ffffff" filter="url(#sh)"/><text x="48.0" y="338.0" font-size="17" fill="#1b1b2f" font-weight="700" text-anchor="start" opacity="1">Costo mensual por servicio (USD)</text><text x="48.0" y="360.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="start" opacity="1">¿El costo crece con el negocio o por otra razón?</text>
+<line x1="94.0" y1="588.0" x2="514.0" y2="588.0" stroke="#ececf4" stroke-width="1"/>
+<text x="84.0" y="592.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">0</text>
+<line x1="94.0" y1="538.0" x2="514.0" y2="538.0" stroke="#ececf4" stroke-width="1"/>
+<text x="84.0" y="542.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">600</text>
+<line x1="94.0" y1="488.0" x2="514.0" y2="488.0" stroke="#ececf4" stroke-width="1"/>
+<text x="84.0" y="492.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">1.200</text>
+<line x1="94.0" y1="438.0" x2="514.0" y2="438.0" stroke="#ececf4" stroke-width="1"/>
+<text x="84.0" y="442.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">1.800</text>
+<line x1="94.0" y1="388.0" x2="514.0" y2="388.0" stroke="#ececf4" stroke-width="1"/>
+<text x="84.0" y="392.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">2.400</text>
+<rect x="108.0" y="523.0" width="42.0" height="65.0" rx="0" fill="#312e81" />
+<rect x="108.0" y="497.2" width="42.0" height="25.8" rx="0" fill="#4f46e5" />
+<rect x="108.0" y="482.2" width="42.0" height="15.0" rx="0" fill="#818cf8" />
+<rect x="108.0" y="474.7" width="42.0" height="7.5" rx="0" fill="#38bdf8" />
+<rect x="108.0" y="462.2" width="42.0" height="12.5" rx="0" fill="#a1a1aa" />
+<text x="129.0" y="454.2" font-size="11.5" fill="#312e81" font-weight="700" text-anchor="middle" opacity="1">1.510</text>
+<text x="129.0" y="608.0" font-size="11.5" fill="#666a82" font-weight="400" text-anchor="middle" opacity="1">jun</text>
+<rect x="178.0" y="521.3" width="42.0" height="66.7" rx="0" fill="#312e81" />
+<rect x="178.0" y="494.7" width="42.0" height="26.7" rx="0" fill="#4f46e5" />
+<rect x="178.0" y="479.7" width="42.0" height="15.0" rx="0" fill="#818cf8" />
+<rect x="178.0" y="471.8" width="42.0" height="7.8" rx="0" fill="#38bdf8" />
+<rect x="178.0" y="458.5" width="42.0" height="13.3" rx="0" fill="#a1a1aa" />
+<text x="199.0" y="450.5" font-size="11.5" fill="#312e81" font-weight="700" text-anchor="middle" opacity="1">1.554</text>
+<text x="199.0" y="608.0" font-size="11.5" fill="#666a82" font-weight="400" text-anchor="middle" opacity="1">jul</text>
+<rect x="248.0" y="518.8" width="42.0" height="69.2" rx="0" fill="#312e81" />
+<rect x="248.0" y="490.9" width="42.0" height="27.9" rx="0" fill="#4f46e5" />
+<rect x="248.0" y="475.9" width="42.0" height="15.0" rx="0" fill="#818cf8" />
+<rect x="248.0" y="467.8" width="42.0" height="8.2" rx="0" fill="#38bdf8" />
+<rect x="248.0" y="453.2" width="42.0" height="14.6" rx="0" fill="#a1a1aa" />
+<text x="269.0" y="445.2" font-size="11.5" fill="#312e81" font-weight="700" text-anchor="middle" opacity="1">1.618</text>
+<text x="269.0" y="608.0" font-size="11.5" fill="#666a82" font-weight="400" text-anchor="middle" opacity="1">ago</text>
+<rect x="318.0" y="513.0" width="42.0" height="75.0" rx="0" fill="#312e81" />
+<rect x="318.0" y="483.8" width="42.0" height="29.2" rx="0" fill="#4f46e5" />
+<rect x="318.0" y="467.3" width="42.0" height="16.5" rx="0" fill="#818cf8" />
+<rect x="318.0" y="458.8" width="42.0" height="8.6" rx="0" fill="#38bdf8" />
+<rect x="318.0" y="441.2" width="42.0" height="17.5" rx="0" fill="#a1a1aa" />
+<text x="339.0" y="433.2" font-size="11.5" fill="#312e81" font-weight="700" text-anchor="middle" opacity="1">1.761</text>
+<text x="339.0" y="608.0" font-size="11.5" fill="#666a82" font-weight="400" text-anchor="middle" opacity="1">sep</text>
+<rect x="388.0" y="506.3" width="42.0" height="81.7" rx="0" fill="#312e81" />
+<rect x="388.0" y="471.3" width="42.0" height="35.0" rx="0" fill="#4f46e5" />
+<rect x="388.0" y="454.8" width="42.0" height="16.5" rx="0" fill="#818cf8" />
+<rect x="388.0" y="445.8" width="42.0" height="9.0" rx="0" fill="#38bdf8" />
+<rect x="388.0" y="425.8" width="42.0" height="20.0" rx="0" fill="#a1a1aa" />
+<text x="409.0" y="417.8" font-size="11.5" fill="#312e81" font-weight="700" text-anchor="middle" opacity="1">1.946</text>
+<text x="409.0" y="608.0" font-size="11.5" fill="#666a82" font-weight="400" text-anchor="middle" opacity="1">oct</text>
+<rect x="458.0" y="499.7" width="42.0" height="88.3" rx="0" fill="#312e81" />
+<rect x="458.0" y="460.5" width="42.0" height="39.2" rx="0" fill="#4f46e5" />
+<rect x="458.0" y="444.0" width="42.0" height="16.5" rx="0" fill="#818cf8" />
+<rect x="458.0" y="434.7" width="42.0" height="9.3" rx="0" fill="#38bdf8" />
+<rect x="458.0" y="413.0" width="42.0" height="21.7" rx="0" fill="#a1a1aa" />
+<text x="479.0" y="405.0" font-size="11.5" fill="#312e81" font-weight="700" text-anchor="middle" opacity="1">2.100</text>
+<text x="479.0" y="608.0" font-size="11.5" fill="#666a82" font-weight="400" text-anchor="middle" opacity="1">nov</text>
+<line x1="94.0" y1="421.3" x2="514.0" y2="421.3" stroke="#d97706" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="98.0" y="415.3" font-size="11" fill="#b45309" font-weight="600" text-anchor="start" opacity="1">presupuesto</text>
+<rect x="538.0" y="394.0" width="12.0" height="12.0" rx="3" fill="#312e81" />
+<text x="558.0" y="405.0" font-size="12" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Data Warehouse (Redshift)</text>
+<rect x="538.0" y="420.0" width="12.0" height="12.0" rx="3" fill="#4f46e5" />
+<text x="558.0" y="431.0" font-size="12" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Procesos de carga (Glue)</text>
+<rect x="538.0" y="446.0" width="12.0" height="12.0" rx="3" fill="#818cf8" />
+<text x="558.0" y="457.0" font-size="12" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Reportería (QuickSight)</text>
+<rect x="538.0" y="472.0" width="12.0" height="12.0" rx="3" fill="#38bdf8" />
+<text x="558.0" y="483.0" font-size="12" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Almacenamiento (S3)</text>
+<rect x="538.0" y="498.0" width="12.0" height="12.0" rx="3" fill="#a1a1aa" />
+<text x="558.0" y="509.0" font-size="12" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Otros servicios</text>
+<rect x="784.0" y="304.0" width="392.0" height="330.0" rx="16" fill="#ffffff" filter="url(#sh)"/><text x="808.0" y="338.0" font-size="17" fill="#1b1b2f" font-weight="700" text-anchor="start" opacity="1">Noviembre por proceso (USD)</text><text x="808.0" y="360.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="start" opacity="1">¿Qué proceso genera el gasto?</text>
+<text x="808.0" y="400.0" font-size="13" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Consultas ad hoc</text>
+<text x="1152.0" y="400.0" font-size="12.5" fill="#666a82" font-weight="600" text-anchor="end" opacity="1">690 · 33%</text>
+<rect x="808.0" y="408.0" width="344.0" height="10.0" rx="5" fill="#ececf4" />
+<rect x="808.0" y="408.0" width="344.0" height="10.0" rx="5" fill="#4f46e5" />
+<text x="808.0" y="444.0" font-size="13" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Carga de ventas</text>
+<text x="1152.0" y="444.0" font-size="12.5" fill="#666a82" font-weight="600" text-anchor="end" opacity="1">520 · 25%</text>
+<rect x="808.0" y="452.0" width="344.0" height="10.0" rx="5" fill="#ececf4" />
+<rect x="808.0" y="452.0" width="259.2" height="10.0" rx="5" fill="#4f46e5" />
+<text x="808.0" y="488.0" font-size="13" fill="#b45309" font-weight="600" text-anchor="start" opacity="1">Sin dueño asignado</text>
+<text x="1152.0" y="488.0" font-size="12.5" fill="#666a82" font-weight="600" text-anchor="end" opacity="1">400 · 19%</text>
+<rect x="808.0" y="496.0" width="344.0" height="10.0" rx="5" fill="#ececf4" />
+<rect x="808.0" y="496.0" width="199.4" height="10.0" rx="5" fill="#d97706" />
+<text x="808.0" y="532.0" font-size="13" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Reportes programados</text>
+<text x="1152.0" y="532.0" font-size="12.5" fill="#666a82" font-weight="600" text-anchor="end" opacity="1">310 · 15%</text>
+<rect x="808.0" y="540.0" width="344.0" height="10.0" rx="5" fill="#ececf4" />
+<rect x="808.0" y="540.0" width="154.6" height="10.0" rx="5" fill="#4f46e5" />
+<text x="808.0" y="576.0" font-size="13" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Carga de inventario</text>
+<text x="1152.0" y="576.0" font-size="12.5" fill="#666a82" font-weight="600" text-anchor="end" opacity="1">180 · 9%</text>
+<rect x="808.0" y="584.0" width="344.0" height="10.0" rx="5" fill="#ececf4" />
+<rect x="808.0" y="584.0" width="89.7" height="10.0" rx="5" fill="#4f46e5" />
+<rect x="24.0" y="654.0" width="1152.0" height="92.0" rx="16" fill="#ffffff" filter="url(#sh)"/>
+<rect x="24.0" y="654.0" width="6.0" height="92.0" rx="3" fill="#4f46e5" />
+<text x="52.0" y="684.0" font-size="13" fill="#4f46e5" font-weight="700" text-anchor="start" opacity="1">Lectura de la demo</text>
+<text x="52.0" y="708.0" font-size="14.5" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">El costo subió 39% en seis meses, mientras el volumen de datos subió 9%. Antes de contratar más capacidad, conviene asignar cada costo a un proceso y</text><text x="52.0" y="728.3" font-size="14.5" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">revisar lo que más consume. El ahorro posible solo se estima con la facturación real.</text>
+<text x="24.0" y="778.0" font-size="12" fill="#666a82" font-weight="400" text-anchor="start" opacity="1">Datos ficticios generados para esta demostración. No corresponden a una empresa ni a un cliente real. Las cifras se calculan desde el archivo de datos publicado junto a la imagen.</text>
+<text x="1176.0" y="778.0" font-size="12" fill="#312e81" font-weight="700" text-anchor="end" opacity="1">ArqData · arqdata.cl</text>
+</svg>

@@ -1,0 +1,9 @@
+producto,precio_clp,stock_hoy,dia_llegada_reposicion,unidades_en_transito,venta_diaria_promedio_28d,cobertura_dias,dia_primer_quiebre,unidades_sin_stock_30d,venta_en_riesgo_clp,estado
+Aceite 1 L,2890,230,9,1400,43.9,5.2,6,121,350103,Riesgo
+Arroz 1 kg,1590,1650,12,1800,63.8,25.9,,0,0,OK
+Detergente 3 L,7490,150,11,650,19.6,7.7,8,46,342400,Riesgo
+Azúcar 1 kg,1290,980,20,1600,49.0,20.0,,0,0,Atención
+Café 250 g,4990,610,14,500,16.8,36.3,,0,0,OK
+Harina 1 kg,1190,520,13,1200,37.8,13.7,,0,0,Atención
+Fideos 400 g,990,2600,16,2200,74.9,34.7,,0,0,OK
+Leche 1 L,1090,2950,10,2700,83.6,35.3,,0,0,OK

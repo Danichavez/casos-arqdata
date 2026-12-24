@@ -1,0 +1,21 @@
+dimension,criterio,cumple
+Calidad,Duplicados controlados,0
+Calidad,Campos clave completos,1
+Calidad,Controles antes de publicar,0
+Calidad,Errores registrados y corregidos en el origen,1
+Integración,Fuentes principales en una base común,0
+Integración,Actualización automática,1
+Integración,Mismo código de cliente en todos los sistemas,0
+Integración,"Historia guardada, no sobrescrita",0
+Gobierno,Métricas definidas por escrito,1
+Gobierno,Responsable por cada dato principal,0
+Gobierno,Origen de cada dato documentado,0
+Gobierno,Reglas de acceso definidas,1
+Disponibilidad,Datos consultables sin pedirlos a TI,1
+Disponibilidad,Frecuencia acorde al uso,1
+Disponibilidad,Al menos dos años de historia,1
+Disponibilidad,Formato legible por otras herramientas,0
+Seguridad y datos personales,Datos personales identificados,1
+Seguridad y datos personales,Acceso según el cargo,1
+Seguridad y datos personales,Registro de quién accede,0
+Seguridad y datos personales,Revisión frente a la Ley 21.719,1

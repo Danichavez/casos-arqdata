@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs>
+<linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#312e81"/><stop offset=".6" stop-color="#4f46e5"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#1e1b4b" flood-opacity=".07"/></filter>
+<clipPath id="heroclip"><rect x="24" y="24" width="1152" height="140" rx="20"/></clipPath>
+</defs>
+<rect x="0.0" y="0.0" width="1200.0" height="800.0" rx="0" fill="#f3f4fb" />
+<rect x="24.0" y="24.0" width="1152.0" height="140.0" rx="20" fill="url(#hero)" />
+<g clip-path="url(#heroclip)" fill="#ffffff"><circle cx="1080" cy="40" r="110" opacity=".08"/><circle cx="960" cy="170" r="80" opacity=".07"/></g>
+<text x="56.0" y="62.0" font-size="13" fill="#ffffff" font-weight="600" text-anchor="start" opacity="0.85">CASO 02 · DISTRIBUIDORA EJEMPLO (EMPRESA FICTICIA)</text>
+<text x="56.0" y="102.0" font-size="30" fill="#ffffff" font-weight="700" text-anchor="start" opacity="1">Anticiparse a quiebres de stock</text>
+<text x="56.0" y="136.0" font-size="16" fill="#ffffff" font-weight="400" text-anchor="start" opacity="0.9">Ventas, inventario y compras en tránsito, juntos: qué producto se va a quedar sin stock y cuándo.</text>
+<rect x="988.0" y="45.0" width="185.9" height="23.0" rx="11.5" fill="#ffffff33" /><text x="1080.9" y="63.0" font-size="13" fill="#ffffff" font-weight="600" text-anchor="middle" opacity="1">DEMO · datos ficticios</text>
+<rect x="24.0" y="184.0" width="373.3" height="100.0" rx="16" fill="#ffffff" filter="url(#sh)"/>
+<rect x="44.0" y="204.0" width="36.0" height="36.0" rx="10" fill="#fef3c7" />
+<circle cx="62.0" cy="222" r="6" fill="#d97706"/>
+<text x="94.0" y="218.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="start" opacity="1">Productos con quiebre proyectado</text>
+<text x="94.0" y="250.0" font-size="26" fill="#312e81" font-weight="700" text-anchor="start" opacity="1">2 de 8</text>
+<text x="94.0" y="272.0" font-size="12.5" fill="#b45309" font-weight="500" text-anchor="start" opacity="1">2 más en atención</text>
+<rect x="413.3" y="184.0" width="373.3" height="100.0" rx="16" fill="#ffffff" filter="url(#sh)"/>
+<rect x="433.3" y="204.0" width="36.0" height="36.0" rx="10" fill="#fef3c7" />
+<circle cx="451.3333333333333" cy="222" r="6" fill="#d97706"/>
+<text x="483.3" y="218.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="start" opacity="1">Venta en riesgo, próximos 30 días</text>
+<text x="483.3" y="250.0" font-size="26" fill="#312e81" font-weight="700" text-anchor="start" opacity="1">$692.503</text>
+<text x="483.3" y="272.0" font-size="12.5" fill="#b45309" font-weight="500" text-anchor="start" opacity="1">Días sin stock × venta diaria × precio</text>
+<rect x="802.7" y="184.0" width="373.3" height="100.0" rx="16" fill="#ffffff" filter="url(#sh)"/>
+<rect x="822.7" y="204.0" width="36.0" height="36.0" rx="10" fill="#eef2ff" />
+<circle cx="840.6666666666666" cy="222" r="6" fill="#4f46e5"/>
+<text x="872.7" y="218.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="start" opacity="1">Aviso anticipado</text>
+<text x="872.7" y="250.0" font-size="26" fill="#312e81" font-weight="700" text-anchor="start" opacity="1">6 días</text>
+<text x="872.7" y="272.0" font-size="12.5" fill="#666a82" font-weight="500" text-anchor="start" opacity="1">Antes del primer quiebre (Aceite 1 L)</text>
+<rect x="24.0" y="304.0" width="744.0" height="330.0" rx="16" fill="#ffffff" filter="url(#sh)"/><text x="48.0" y="338.0" font-size="17" fill="#1b1b2f" font-weight="700" text-anchor="start" opacity="1">Stock proyectado: Aceite 1 L</text><text x="48.0" y="360.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="start" opacity="1">¿Llega la reposición antes de que se acabe el stock? En unidades, próximos 30 días.</text>
+<line x1="94.0" y1="588.0" x2="738.0" y2="588.0" stroke="#ececf4" stroke-width="1"/>
+<text x="84.0" y="592.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">0</text>
+<line x1="94.0" y1="538.0" x2="738.0" y2="538.0" stroke="#ececf4" stroke-width="1"/>
+<text x="84.0" y="542.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">373</text>
+<line x1="94.0" y1="488.0" x2="738.0" y2="488.0" stroke="#ececf4" stroke-width="1"/>
+<text x="84.0" y="492.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">746</text>
+<line x1="94.0" y1="438.0" x2="738.0" y2="438.0" stroke="#ececf4" stroke-width="1"/>
+<text x="84.0" y="442.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">1.119</text>
+<line x1="94.0" y1="388.0" x2="738.0" y2="388.0" stroke="#ececf4" stroke-width="1"/>
+<text x="84.0" y="392.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">1.492</text>
+<rect x="201.3" y="388.0" width="64.4" height="200.0" rx="0" fill="#fef3c7" />
+<text x="233.5" y="406.0" font-size="12.5" fill="#b45309" font-weight="700" text-anchor="middle" opacity="1">3 días sin stock</text>
+<polyline fill="none" stroke="#4f46e5" stroke-width="3" points="94.0,557.2 115.5,563.0 136.9,568.9 158.4,574.8 179.9,580.7 201.3,586.6 222.8,588.0 244.3,588.0 265.7,588.0 287.2,406.2 308.7,412.1 330.1,418.0 351.6,423.8 373.1,429.7 394.5,435.6 416.0,441.5 437.5,447.4 458.9,453.3 480.4,459.1 501.9,465.0 523.3,470.9 544.8,476.8 566.3,482.7 587.7,488.6 609.2,494.5 630.7,500.3 652.1,506.2 673.6,512.1 695.1,518.0 716.5,523.9 738.0,529.8"/>
+<line x1="287.2" y1="388.0" x2="287.2" y2="588.0" stroke="#312e81" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="293.2" y="580.0" font-size="12" fill="#312e81" font-weight="600" text-anchor="start" opacity="1">Llega reposición (día 9)</text>
+<text x="94.0" y="608.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="middle" opacity="1">día 0</text>
+<text x="201.3" y="608.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="middle" opacity="1">día 5</text>
+<text x="308.7" y="608.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="middle" opacity="1">día 10</text>
+<text x="416.0" y="608.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="middle" opacity="1">día 15</text>
+<text x="523.3" y="608.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="middle" opacity="1">día 20</text>
+<text x="630.7" y="608.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="middle" opacity="1">día 25</text>
+<text x="738.0" y="608.0" font-size="11" fill="#666a82" font-weight="400" text-anchor="middle" opacity="1">día 30</text>
+<rect x="784.0" y="304.0" width="392.0" height="330.0" rx="16" fill="#ffffff" filter="url(#sh)"/><text x="808.0" y="338.0" font-size="17" fill="#1b1b2f" font-weight="700" text-anchor="start" opacity="1">Cobertura por producto</text><text x="808.0" y="360.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="start" opacity="1">Días que alcanza el stock de hoy al ritmo de venta actual.</text>
+<text x="808.0" y="396.0" font-size="11.5" fill="#666a82" font-weight="600" text-anchor="start" opacity="1">Producto</text>
+<text x="994.0" y="396.0" font-size="11.5" fill="#666a82" font-weight="600" text-anchor="end" opacity="1">Cobertura</text>
+<text x="1064.0" y="396.0" font-size="11.5" fill="#666a82" font-weight="600" text-anchor="end" opacity="1">Reposición</text>
+<text x="808.0" y="422.0" font-size="13" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Aceite 1 L</text>
+<text x="994.0" y="422.0" font-size="13" fill="#1b1b2f" font-weight="600" text-anchor="end" opacity="1">5,2 días</text>
+<text x="1064.0" y="422.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">día 9</text>
+<rect x="1080.0" y="408.0" width="58.3" height="21.0" rx="10.5" fill="#fef3c7" /><text x="1109.1" y="424.0" font-size="11" fill="#b45309" font-weight="600" text-anchor="middle" opacity="1">Riesgo</text>
+<text x="808.0" y="448.0" font-size="13" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Detergente 3 L</text>
+<text x="994.0" y="448.0" font-size="13" fill="#1b1b2f" font-weight="600" text-anchor="end" opacity="1">7,7 días</text>
+<text x="1064.0" y="448.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">día 11</text>
+<rect x="1080.0" y="434.0" width="58.3" height="21.0" rx="10.5" fill="#fef3c7" /><text x="1109.1" y="450.0" font-size="11" fill="#b45309" font-weight="600" text-anchor="middle" opacity="1">Riesgo</text>
+<text x="808.0" y="474.0" font-size="13" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Harina 1 kg</text>
+<text x="994.0" y="474.0" font-size="13" fill="#1b1b2f" font-weight="600" text-anchor="end" opacity="1">13,7 días</text>
+<text x="1064.0" y="474.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">día 13</text>
+<rect x="1080.0" y="460.0" width="71.0" height="21.0" rx="10.5" fill="#fff7ed" /><text x="1115.5" y="476.0" font-size="11" fill="#d97706" font-weight="600" text-anchor="middle" opacity="1">Atención</text>
+<text x="808.0" y="500.0" font-size="13" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Azúcar 1 kg</text>
+<text x="994.0" y="500.0" font-size="13" fill="#1b1b2f" font-weight="600" text-anchor="end" opacity="1">20,0 días</text>
+<text x="1064.0" y="500.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">día 20</text>
+<rect x="1080.0" y="486.0" width="71.0" height="21.0" rx="10.5" fill="#fff7ed" /><text x="1115.5" y="502.0" font-size="11" fill="#d97706" font-weight="600" text-anchor="middle" opacity="1">Atención</text>
+<text x="808.0" y="526.0" font-size="13" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Arroz 1 kg</text>
+<text x="994.0" y="526.0" font-size="13" fill="#1b1b2f" font-weight="600" text-anchor="end" opacity="1">25,9 días</text>
+<text x="1064.0" y="526.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">día 12</text>
+<rect x="1080.0" y="512.0" width="32.8" height="21.0" rx="10.5" fill="#eef2ff" /><text x="1096.4" y="528.0" font-size="11" fill="#4f46e5" font-weight="600" text-anchor="middle" opacity="1">OK</text>
+<text x="808.0" y="552.0" font-size="13" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Fideos 400 g</text>
+<text x="994.0" y="552.0" font-size="13" fill="#1b1b2f" font-weight="600" text-anchor="end" opacity="1">34,7 días</text>
+<text x="1064.0" y="552.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">día 16</text>
+<rect x="1080.0" y="538.0" width="32.8" height="21.0" rx="10.5" fill="#eef2ff" /><text x="1096.4" y="554.0" font-size="11" fill="#4f46e5" font-weight="600" text-anchor="middle" opacity="1">OK</text>
+<text x="808.0" y="578.0" font-size="13" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Leche 1 L</text>
+<text x="994.0" y="578.0" font-size="13" fill="#1b1b2f" font-weight="600" text-anchor="end" opacity="1">35,3 días</text>
+<text x="1064.0" y="578.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">día 10</text>
+<rect x="1080.0" y="564.0" width="32.8" height="21.0" rx="10.5" fill="#eef2ff" /><text x="1096.4" y="580.0" font-size="11" fill="#4f46e5" font-weight="600" text-anchor="middle" opacity="1">OK</text>
+<text x="808.0" y="604.0" font-size="13" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Café 250 g</text>
+<text x="994.0" y="604.0" font-size="13" fill="#1b1b2f" font-weight="600" text-anchor="end" opacity="1">36,3 días</text>
+<text x="1064.0" y="604.0" font-size="13" fill="#666a82" font-weight="400" text-anchor="end" opacity="1">día 14</text>
+<rect x="1080.0" y="590.0" width="32.8" height="21.0" rx="10.5" fill="#eef2ff" /><text x="1096.4" y="606.0" font-size="11" fill="#4f46e5" font-weight="600" text-anchor="middle" opacity="1">OK</text>
+<rect x="24.0" y="654.0" width="1152.0" height="92.0" rx="16" fill="#ffffff" filter="url(#sh)"/>
+<rect x="24.0" y="654.0" width="6.0" height="92.0" rx="3" fill="#4f46e5" />
+<text x="52.0" y="684.0" font-size="13" fill="#4f46e5" font-weight="700" text-anchor="start" opacity="1">Lectura de la demo</text>
+<text x="52.0" y="708.0" font-size="14.5" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">Aceite 1 L alcanza para 5,2 días y la reposición llega el día 9. Ver ventas, stock y compras en tránsito en un mismo lugar permite adelantar un pedido o</text><text x="52.0" y="728.3" font-size="14.5" fill="#1b1b2f" font-weight="400" text-anchor="start" opacity="1">redistribuir stock antes del quiebre, en vez de enterarse cuando el producto ya falta en la sala de ventas.</text>
+<text x="24.0" y="778.0" font-size="12" fill="#666a82" font-weight="400" text-anchor="start" opacity="1">Datos ficticios generados para esta demostración. No corresponden a una empresa ni a un cliente real. Las cifras se calculan desde el archivo de datos publicado junto a la imagen.</text>
+<text x="1176.0" y="778.0" font-size="12" fill="#312e81" font-weight="700" text-anchor="end" opacity="1">ArqData · arqdata.cl</text>
+</svg>

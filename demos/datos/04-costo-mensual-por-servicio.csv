@@ -1,0 +1,31 @@
+mes_2026,servicio,costo_usd
+jun,Data Warehouse (Redshift),780
+jun,Procesos de carga (Glue),310
+jun,Reportería (QuickSight),180
+jun,Almacenamiento (S3),90
+jun,Otros servicios,150
+jul,Data Warehouse (Redshift),800
+jul,Procesos de carga (Glue),320
+jul,Reportería (QuickSight),180
+jul,Almacenamiento (S3),94
+jul,Otros servicios,160
+ago,Data Warehouse (Redshift),830
+ago,Procesos de carga (Glue),335
+ago,Reportería (QuickSight),180
+ago,Almacenamiento (S3),98
+ago,Otros servicios,175
+sep,Data Warehouse (Redshift),900
+sep,Procesos de carga (Glue),350
+sep,Reportería (QuickSight),198
+sep,Almacenamiento (S3),103
+sep,Otros servicios,210
+oct,Data Warehouse (Redshift),980
+oct,Procesos de carga (Glue),420
+oct,Reportería (QuickSight),198
+oct,Almacenamiento (S3),108
+oct,Otros servicios,240
+nov,Data Warehouse (Redshift),1060
+nov,Procesos de carga (Glue),470
+nov,Reportería (QuickSight),198
+nov,Almacenamiento (S3),112
+nov,Otros servicios,260
